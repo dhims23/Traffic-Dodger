@@ -46,7 +46,7 @@ python main.py
 
 ## Credits
 
-Vehicle assets by [Kenney](https://kenney.nl) — CC0 License.
+Vehicle assets by [itch.io](https://itch.io/game-assets) — Vehicles
 
 ---
 Developed by Dhimas Sukma Majida as part of my preparation for pursuing a Bachelor's degree in Computer Science.
